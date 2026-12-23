@@ -2,7 +2,7 @@
   "background": "#12101c",
   "darkBackground": true,
   "audio": "playback",
-  "edgeToEdge": true,
+  "edgeToEdge": false,
   "keepAwake": false,
   "enlargeOnPad": false,
   "store": {
