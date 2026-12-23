@@ -1,0 +1,27 @@
+{
+  "identifier": "5F1C0A10",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "6F0A1B2C",
+      "localizations": [
+        {
+          "description": "The full game",
+          "displayName": "The full game",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.taugustincst.pocketdecks.full_unlock",
+      "referenceName": "The full game",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}
